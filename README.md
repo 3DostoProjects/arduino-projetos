@@ -31,9 +31,6 @@ Os códigos foram escritos a partir de 2021 e podem pedir ajustes nas versões a
 
 O arquivo [LICENSE](LICENSE) vale **só para o código que eu escrevi**. Ele não cobre trechos de outras pessoas, que continuam sendo dos seus autores e estão creditados no README do projeto. As bibliotecas seguem as próprias licenças.
 
-Projetos com trechos de terceiros: [Super Meter: trena ultrassônica](trena-ultrassonica/), [Data logger para Excel com Arduino Leonardo](data-logger-excel/), [Rádio FM com TEA5767 e OLED](radio-fm-tea5767/).
-
-
 ## Outras coleções
 
 - [Projetos com ESP32](https://github.com/3DostoProjects/esp32-projetos)
