@@ -29,9 +29,6 @@ Não precisa instalar bibliotecas além das que já vêm com a placa.
 1. Abra a pasta do código na Arduino IDE, escolha a placa e a porta e clique em Carregar.
 2. Abra o Monitor Serial em 9600 para interagir com os exemplos.
 
-## Créditos
-
-O contador de botão segue as aulas do canal GVensino.
 
 ---
 
