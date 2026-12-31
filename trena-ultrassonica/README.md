@@ -41,14 +41,6 @@ As bibliotecas não acompanham o projeto. Instale pelos links oficiais:
 2. Comece pela versão 3, mais simples. A versão 4 acrescenta o menu com encoder.
 3. Gire o potenciômetro para escolher a distância do alarme.
 
-## Créditos
-
-A função que mede a distância vem do radar de Dejan Nedelkovski ([HowToMechatronics](https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/)). O menu e a leitura do encoder da versão 4 são adaptados do menu em LCD de Abraão Lacerda. O alarme ajustável, o cronômetro, a temperatura e a união de tudo são meus.
-
-## Licença
-
-O arquivo [LICENSE](../LICENSE) vale **só para a minha parte** deste projeto. Os trechos de Dejan Nedelkovski e Abraão Lacerda continuam sendo dos seus autores e não estão cobertos por essa licença. Para usar esses trechos fora do estudo, consulte o autor original.
-
 ---
 
 **Dostoiewsky Carvalho** | [DostoLab Tecnologia LTDA](https://dostolab.com.br)
