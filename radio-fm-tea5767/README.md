@@ -39,13 +39,6 @@ As bibliotecas não acompanham o projeto. Instale pelos links oficiais:
 2. Abra a pasta do código na Arduino IDE, escolha a placa e a porta e clique em Carregar.
 3. Na versão com botões, troque a lista station[] pelas rádios da sua cidade.
 
-## Créditos
-
-A versão com botões parte do rádio de Anas Kuzechie. A versão com potenciômetro parte de uma aula do canal WR Kits. As telas e a união com o OLED são a minha parte.
-
-## Licença
-
-O arquivo [LICENSE](../LICENSE) vale **só para a minha parte** deste projeto. Os trechos de Anas Kuzechie e WR Kits continuam sendo dos seus autores e não estão cobertos por essa licença. Para usar esses trechos fora do estudo, consulte o autor original.
 
 ---
 
