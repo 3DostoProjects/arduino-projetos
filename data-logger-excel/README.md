@@ -28,13 +28,6 @@ Não precisa instalar bibliotecas além das que já vêm com a placa.
 2. Abra a pasta do código na Arduino IDE, escolha a placa e a porta e clique em Carregar.
 3. Abra o Excel, clique numa célula e solte o pino 12 do GND.
 
-## Créditos
-
-Adaptado do projeto Q0482 do canal [Brincando com Ideias](https://www.youtube.com/brincandocomideias). A pausa e as funções de teclado vêm dele. A minha parte é o registro do estado do LED na planilha.
-
-## Licença
-
-O arquivo [LICENSE](../LICENSE) vale **só para a minha parte** deste projeto. Os trechos de Brincando com Ideias continuam sendo dos seus autores e não estão cobertos por essa licença. Para usar esses trechos fora do estudo, consulte o autor original.
 
 ---
 
